@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokesh Neelam | Portfolio</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            background: #0f172a;
+            color: #e2e8f0
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 60px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(10px);
+            z-index: 1000
+        }
+
+        nav h2 {
+            font-weight: 700;
+            color: #38bdf8
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none
+        }
+
+        nav ul li {
+            margin-left: 25px
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            position: relative
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #38bdf8;
+            left: 0;
+            bottom: -5px;
+            transition: 0.3s
+        }
+
+        nav a:hover::after {
+            width: 100%
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(-45deg, #0ea5e9, #6366f1, #22c55e, #06b6d4);
+            background-size: 400% 400%;
+            animation: gradient 12s ease infinite
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: 700
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-top: 10px
+        }
+
+        .typing {
+            color: #fff;
+            border-right: 3px solid #fff;
+            white-space: nowrap;
+            overflow: hidden;
+            width: 0;
+            animation: typing 4s steps(30, end) infinite alternate, blink 0.7s infinite
+        }
+
+        /* Buttons */
+        .btn {
+            margin: 10px;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s
+        }
+
+        .btn:hover {
+            transform: scale(1.1)
+        }
+
+        .linkedin {
+            background: #0077b5;
+            color: #fff
+        }
+
+        .github {
+            background: #111;
+            color: #fff
+        }
+
+        .resume {
+            background: #22c55e;
+            color: #fff
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 20px;
+            text-align: center
+        }
+
+        h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #38bdf8
+        }
+
+        /* Skills */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 20px
+        }
+
+        .grid div {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s
+        }
+
+        .grid div:hover {
+            transform: translateY(-10px);
+            background: #38bdf8;
+            color: #000
+        }
+
+        /* Projects */
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 15px;
+            transition: 0.4s
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5)
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #38bdf8
+        }
+
+        /* Footer */
+        footer {
+            background: #020617;
+            padding: 20px
+        }
+
+        /* Animations */
+        @keyframes gradient {
+            0% {
+                background-position: 0%
+            }
+
+            50% {
+                background-position: 100%
+            }
+
+            100% {
+                background-position: 0%
+            }
+        }
+
+        @keyframes typing {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 100%
+            }
+        }
+
+        @keyframes blink {
+            50% {
+                border-color: transparent
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Lokesh</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Lokesh Neelam</h1>
+        <p class="typing">Java Backend Developer</p>
+
+        <div>
+            <a href="mailto:neelamlokesh7029@gmail.com" class="btn"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/lokesh-neelam-3b687b297" target="_blank" class="btn linkedin"><i
+                    class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/LOKESHNEE" target="_blank" class="btn github"><i class="fab fa-github"></i></a>
+            <a href="Lokesh_Neelam_.pdf" download class="btn resume"><i class="fas fa-download"></i></a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Computer Science graduate focused on Java backend development, building scalable applications and solving
+            real-world problems.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid">
+            <div>Java</div>
+            <div>MySQL</div>
+            <div>React</div>
+            <div>MongoDB</div>
+            <div>JavaScript</div>
+            <div>HTML</div>
+            <div>CSS</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>Smart Habit Tracker</h3>
+            <p>Java + MySQL CRUD app</p>
+            <a href="#">View Code</a>
+        </div>
+
+        <div class="card">
+            <h3>Resume Builder</h3>
+            <p>Authentication & role-based system</p>
+            <a href="#">View Code</a>
+        </div>
+
+        <div class="card">
+            <h3>Diet Planning App</h3>
+            <p>BMI + calorie tracking</p>
+            <a href="#">Live Demo</a>
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: neelamlokesh7029@gmail.com</p>
+        <p>Phone: 8217850066</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Lokesh Neelam</p>
+    </footer>
+
+</body>
+
+</html>
